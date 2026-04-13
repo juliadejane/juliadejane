@@ -13,9 +13,9 @@
 <p align="center">
   <i>
 i'm a developer in progress who loves to explore ideas deeply and turn them into projects that feel both functional and magical  
-i enjoy blending tech with creativity — coding, learning, and designing in ways that feel personal and whimsical   
-currently building meaningful things, learning new tools, and always curious about how systems connect behind the scenes 
-soft thoughts, sharp mind, and a little sparkle in everything i do
+i enjoy blending tech with creativity — coding, learning, and designing in ways that feel personal and whimsical. 
+Currently building meaningful things, learning new tools, and always curious about how systems connect behind the scenes. 
+Soft thoughts, sharp mind, and a little sparkle in everything i do
   </i>
 </p>
 
